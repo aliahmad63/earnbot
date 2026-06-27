@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EarnBot Forum</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h2>🚀 EarnBot Forum</h2>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Posts</a>
+    <a href="#">Login</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>Welcome to EarnBot</h1>
+  <p>Free Tech Discussion Platform</p>
+</section>
+
+<section class="posts">
+
+  <div class="post">
+    <h3>How to start freelancing?</h3>
+    <p>Beginner guide for 2026</p>
+  </div>
+
+  <div class="post">
+    <h3>Best programming language</h3>
+    <p>Python vs JavaScript vs PHP</p>
+  </div>
+
+</section>
+
+<footer>
+  <p>© 2026 EarnBot Forum</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+body{
+  margin:0;
+  font-family:Arial;
+  background:#f4f6fb;
+}
+
+header{
+  background:#0d6efd;
+  color:white;
+  padding:15px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+nav a{
+  color:white;
+  margin-left:10px;
+  text-decoration:none;
+}
+
+.hero{
+  text-align:center;
+  padding:40px;
+  background:white;
+}
+
+.posts{
+  width:60%;
+  margin:auto;
+}
+
+.post{
+  background:white;
+  padding:15px;
+  margin:10px 0;
+  border-radius:10px;
+}
+
+footer{
+  text-align:center;
+  padding:15px;
+  background:#0d6efd;
+  color:white;
+  margin-top:20px;
+}console.log("EarnBot loaded successfully 🚀");
